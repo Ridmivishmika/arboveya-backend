@@ -297,6 +297,8 @@ using (var scope = app.Services.CreateScope())
             ALTER TABLE ""Users"" ADD COLUMN IF NOT EXISTS ""BankBranch"" character varying(100);
             ALTER TABLE ""Users"" ADD COLUMN IF NOT EXISTS ""BankRoutingCode"" character varying(100);
             UPDATE ""SiteSettings"" SET ""WhatsAppNumber"" = '0767810420' WHERE ""WhatsAppNumber"" = '0717981355' OR ""WhatsAppNumber"" IS NULL OR ""WhatsAppNumber"" = '';
+            UPDATE ""SiteSettings"" SET ""AboutUsContent"" = 'Arboveya is dedicated to bringing 100% pure dried herbal leaves, botanical leaf powders, organic herbal teas, and natural wellness seeds to support a healthier and balanced lifestyle.' WHERE ""AboutUsContent"" LIKE '%vibrant, healthy plants%';
+            UPDATE ""SiteSettings"" SET ""HomePageHeroText"" = 'Nature''s Healing, Perfected — Pure Dried Herbal Leaves, Powders & Teas' WHERE ""HomePageHeroText"" LIKE '%Bring Nature Indoors%';
             DELETE FROM ""Users"" WHERE ""Email"" IN ('test_arboveya_check@example.com', 'test_cleanup_user@example.com');
         ");
 

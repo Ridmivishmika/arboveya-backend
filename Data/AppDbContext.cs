@@ -230,8 +230,8 @@ public class AppDbContext : DbContext
             entity.HasData(new SiteSettings
             {
                 Id = 1,
-                HomePageHeroText = "Bring Nature Indoors with Arboveya's Premium Botanical Collection",
-                AboutUsContent = "Arboveya is dedicated to bringing vibrant, healthy plants, botanical care accessories, and sustainable greenery into your homes and workplaces.",
+                HomePageHeroText = "Nature's Healing, Perfected — Pure Dried Herbal Leaves, Powders & Teas",
+                AboutUsContent = "Arboveya is dedicated to bringing 100% pure dried herbal leaves, botanical leaf powders, organic herbal teas, and natural wellness seeds to support a healthier and balanced lifestyle.",
                 FacebookLink = "https://www.facebook.com/share/1DspKR2vtm/",
                 WhatsAppNumber = "0767810420",
                 UpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc)
